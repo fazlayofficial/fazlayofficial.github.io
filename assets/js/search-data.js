@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-posts",
           title: "Posts",
-          description: "",
+          description: "Research notes and project write-ups on TinyML, Edge AI, federated learning, and intelligent healthcare systems.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/posts/";
