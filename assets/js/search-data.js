@@ -70,17 +70,6 @@ ninja.data = [{
             window.location.href = "/blog/2026/on-device-personalization-wheelchair/";
           
         },
-      },{id: "post-hello-hangzhou-starting-my-master-39-s-at-china-jiliang-university",
-        
-          title: "Hello, Hangzhou: Starting My Master&#39;s at China Jiliang University",
-        
-        description: "Beginning a master&#39;s in Instrument Science and Technology at China Jiliang University, Hangzhou, on the President&#39;s Scholarship — and where my TinyML research goes next.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/hello-hangzhou/";
-          
-        },
       },{id: "post-tinysensenet-a-lightweight-semg-imu-fusion-network-using-tinyml",
         
           title: "TinySenseNet: A Lightweight sEMG-IMU Fusion Network Using TinyML",
