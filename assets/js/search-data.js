@@ -48,6 +48,17 @@ ninja.data = [{
             window.location.href = "/blog/2026/federated-tinyml-ebike-safety/";
           
         },
+      },{id: "post-new-directions-tinyml-where-the-cloud-cannot-go",
+        
+          title: "New Directions: TinyML Where the Cloud Cannot Go",
+        
+        description: "Three project directions I am developing — SmartBowel Wear, adverse glycaemic event forecasting on Cortex-M, and ASD attention quantification with AR and computer vision — and the principle connecting them.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/new-directions-tinyml-healthcare/";
+          
+        },
       },{id: "post-120-seconds-to-personalize-on-device-adaptive-tinyml-for-semg-wheelchair-control",
         
           title: "120 Seconds to Personalize: On-Device Adaptive TinyML for sEMG Wheelchair Control",
