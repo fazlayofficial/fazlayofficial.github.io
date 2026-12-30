@@ -37,7 +37,40 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-tinysensenet-a-lightweight-semg-imu-fusion-network-using-tinyml",
+        },{id: "post-federated-tinyml-for-e-bike-safety-detecting-phone-distraction-without-collecting-your-data",
+        
+          title: "Federated TinyML for E-Bike Safety: Detecting Phone Distraction Without Collecting Your Data",
+        
+        description: "My emerging research direction: privacy-preserving federated TinyML across heterogeneous Android and iPhone smartphones to detect student phone-use distraction during e-bike riding — without raw sensor data leaving the device.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/federated-tinyml-ebike-safety/";
+          
+        },
+      },{id: "post-120-seconds-to-personalize-on-device-adaptive-tinyml-for-semg-wheelchair-control",
+        
+          title: "120 Seconds to Personalize: On-Device Adaptive TinyML for sEMG Wheelchair Control",
+        
+        description: "Leave-one-subject-out accuracy rose from 56.8% to 95.5% after 120 seconds of on-device personalization on a 256 KB Arduino Nano 33 BLE Sense Lite (manuscript under review at Journal of Neural Engineering).",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/on-device-personalization-wheelchair/";
+          
+        },
+      },{id: "post-hello-hangzhou-starting-my-master-39-s-at-china-jiliang-university",
+        
+          title: "Hello, Hangzhou: Starting My Master&#39;s at China Jiliang University",
+        
+        description: "Beginning a master&#39;s in Instrument Science and Technology at China Jiliang University, Hangzhou, on the President&#39;s Scholarship — and where my TinyML research goes next.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/hello-hangzhou/";
+          
+        },
+      },{id: "post-tinysensenet-a-lightweight-semg-imu-fusion-network-using-tinyml",
         
           title: "TinySenseNet: A Lightweight sEMG-IMU Fusion Network Using TinyML",
         
