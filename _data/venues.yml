@@ -1,9 +1,23 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"COMPAS":
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
+"ICEEIE":
   color: "#009f36"
+
+"QPAIN":
+  color: "#b509ac"
+
+"NCIM":
+  color: "#e07b39"
+
+"ICCIT":
+  color: "#6a3d9a"
+
+"PECCII":
+  color: "#1f78b4"
+
+"Accepted":
+  color: "#009f36"
+
+"Under Review":
+  color: "#888888"

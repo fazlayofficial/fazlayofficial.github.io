@@ -2,18 +2,18 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Fazlay Rabby Homepage # the website title (if blank, full name will be used instead)
+title: Fazlay Rabby # the website title (if blank, full name will be used instead)
 first_name: Fazlay
 middle_name: 
 last_name: Rabby
 contact_note: >
-  Aspiring Ph.D. Candidate (Fall 2026). Contact me for research collaborations.
+  Master's researcher at China Jiliang University. Contact me for research collaborations in TinyML, Edge AI, and federated learning.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Researcher in Edge AI, TinyML & Healthcare Microsystems. Founder of Tiny Neurons Research Group.
+  Master's researcher in Instrument Science and Technology at China Jiliang University, working on TinyML, Edge AI, privacy-preserving federated learning, and healthcare microsystems. Founder of Tiny Neurons Research Group.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Based in Dhaka, Bangladesh.
-keywords: tinyml, edge-ai, biomedical-signal-processing, iot, stm32, esp32, lorawan, healthcare-ai
+  Based in Hangzhou, China.
+keywords: tinyml, edge-ai, federated-learning, biomedical-signal-processing, biosignal-processing, iot, stm32, esp32, lorawan, healthcare-ai, assistive-robotics
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚡️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -90,8 +90,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: al-folio # blog_name will be displayed in your blog page
-blog_description: a simple whitespace theme for academics
+blog_name: Fazlay Rabby # blog_name will be displayed in your blog page
+blog_description: Notes on TinyML, Edge AI, biosignal processing, and healthcare microsystems
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -269,8 +269,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Rabby]
+  first_name: [Fazlay, F.]
 
   style: apa
   locale: en

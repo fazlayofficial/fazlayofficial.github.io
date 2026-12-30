@@ -1,14 +1,12 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - fazlayofficial
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - fazlayofficial/fazlayofficial.github.io
+  - fazlayofficial/arduinoble-myo-patch
+  - fazlayofficial/Evo-Extractor-myo-raw-emg-extractor
+  - fazlayofficial/fitbit-asd-accel-monitoring
+  - fazlayofficial/ride-data-collector
+  - fazlayofficial/tiny-neurons-student-gateway

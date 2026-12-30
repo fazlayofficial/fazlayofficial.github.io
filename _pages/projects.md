@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of my cool projects.
+description: Research projects in TinyML, Edge AI, biosignal processing, wearable healthcare, and assistive robotics.
 nav: true
 nav_order: 3
 display_categories: [Ongoing, Completed]

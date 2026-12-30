@@ -1,255 +1,347 @@
 cv:
   name: Fazlay Rabby
-  label: Embedded Machine Learning Researcher
-  email: fazlay.raby@ieee.org
-  location: Dhaka, Bangladesh
+  label: Master's Researcher in Instrument Science and Technology | TinyML and Edge AI
+  email: fazlay.rabby@ieee.org
+  location: Hangzhou, China
   image: ""
+  website: https://fazlayofficial.github.io/
   summary: >
-    I am an aspiring Ph.D. candidate interested in Embedded Machine Learning (TinyML) and Edge AI,
-    particularly for robotics and healthcare applications. I focus on building efficient AI models
-    that can run directly on small embedded devices such as ARM Cortex M microcontrollers. My work
-    includes reducing model size, designing hardware friendly neural networks, and developing on
-    device learning systems that operate within strict memory and power limits. My goal is to make
-    advanced AI practical for real world use in assistive robotics, wearable health devices,
-    industrial systems, and computer vision based behavior analysis, especially in environments
-    where internet access or cloud computing is limited or unavailable.
+    Embedded AI researcher and engineer with hands-on experience in TinyML, Edge AI, and biosignal
+    processing, focused on building intelligent systems that operate under strict memory and power
+    constraints. Currently pursuing a Master's in Instrument Science and Technology at China Jiliang
+    University on the President's Scholarship, with an emerging direction in privacy-preserving
+    federated TinyML across heterogeneous smartphones. Designed and deployed lightweight neural
+    networks for real-time inference on ARM Cortex-M microcontrollers and ESP32 for robotics,
+    wearable health monitoring, and assistive technology, emphasizing model quantization, on-device
+    learning, and clinical interpretability in resource-constrained environments.
 
-  social_networks: []
+  social_networks:
+    - network: GitHub
+      username: fazlayofficial
+    - network: LinkedIn
+      username: fazlayrabbyofficial
 
   address:
     street: ""
-    city: Dhaka
-    region: Dhaka Division
+    city: Hangzhou
+    region: Zhejiang
     postalCode: ""
-    countryCode: BD
+    countryCode: CN
 
   sections:
     Education:
+      - institution: China Jiliang University
+        location: Hangzhou, China
+        url: "https://www.cjlu.edu.cn"
+        area: Instrument Science and Technology
+        studyType: "Master's Degree"
+        start_date: 2026-09
+        end_date: 2029-06
+        score: ""
+        courses: ""
+        highlights:
+          - "President's Scholarship: full tuition waiver with monthly living expenses covered"
+          - "Research direction: privacy-preserving federated TinyML, heterogeneous edge AI, and cross-platform smartphone sensing"
+
       - institution: University of Liberal Arts Bangladesh (ULAB)
         location: Dhaka, Bangladesh
-        url: ""
+        url: "https://ulab.edu.bd"
         area: Electrical and Electronic Engineering
         studyType: Bachelor of Science
         start_date: 2020-01
         end_date: 2024-02
-        score: "CGPA: 3.59 / 4.00"
-        courses: "Digital Signal Processing, Analog Integrated Circuits, Microprocessor & Embedded Systems, Control Systems, VLSI Design"
+        score: "CGPA: 3.59 / 4.00 (top 5% of graduating cohort in EEE)"
+        courses: "Digital Signal Processing, Microprocessor and Embedded Systems, Control Systems, Analog Integrated Circuits, VLSI Design"
         highlights:
-          - "Thesis: Detecting Preeclampsia with Machine Learning Algorithms (Supervised by Dr. A.B.M. Sayeed Ud Doulah)"
+          - "Final year thesis: Detecting Preeclampsia with Machine Learning Algorithms (supervised by Dr. A. B. M. Sayeed Ud Doulah); resulted in 2 peer-reviewed IEEE conference publications and 2nd Runners-up in the ULAB EEE Capstone Project Award 2024"
+          - "Merit-based Scholarship (USD 3,500) for academic excellence, 2020-2024"
+          - "IELTS Academic (February 2026): Overall Band 6.5 (Listening 7.0, Reading 7.0, Writing 6.0, Speaking 6.5)"
 
     Experience:
+      - company: Southeast University
+        position: Research Assistant
+        location: Dhaka, Bangladesh
+        start_date: 2024-09
+        end_date:
+        summary: "Research in embedded AI, TinyML, and wearable biosignal systems under Dr. A. B. M. Sayeed Ud Doulah, Associate Professor, Dept. of EEE."
+        highlights:
+          - "Led development of the SmartBowel Wear wearable system for colorectal cancer risk stratification using MEMS acoustic sensors on STM32 microcontrollers"
+          - "Developed computer vision pipelines for ASD/ADHD behavioural assessment using AR-based literacy tasks (OpenCV, MediaPipe, TensorFlow/Keras)"
+          - "Developed custom firmware for Fitbit Versa 3 to capture accelerometry data from ADHD patients during cognitive tasks"
+          - "Co-authored peer-reviewed publications on LoRaWAN wearables, preeclampsia prediction, and edge-deployed ML for clinical applications"
+
       - company: Stamford University Bangladesh
-        position: IoT & TinyML Instructor (Part-time, Onsite)
+        position: IoT and TinyML Instructor (Part-time, Onsite)
         location: Dhaka, Bangladesh
         start_date: 2025-10
-        end_date:
-        summary: "Designing a comprehensive Machine Learning curriculum for undergraduate engineering students with emphasis on embedded AI applications."
+        end_date: 2026-01
+        summary: "Designed a Machine Learning curriculum for undergraduate engineering students with emphasis on embedded AI applications."
         highlights:
-          - "Supervising student research projects on practical ML model development, optimization, and edge deployment."
-          - "Mentored 20+ undergraduate students, leading to 5+ conference-level research projects and 2 publications in preparation."
-          - "Delivered a guest seminar titled 'Bridging AI and EEE: Intelligent Solutions for Modern Engineering,' highlighting TinyML applications in IoT."
+          - "Supervised student research projects on practical ML model development, optimization, and edge deployment"
+          - "Mentored 20+ undergraduate students, leading to 5+ conference-level research projects and 2 publications in preparation"
+          - "Delivered guest seminar: Bridging AI and EEE: Intelligent Solutions for Modern Engineering"
 
       - company: ANTT Robotics Ltd (Industrial Automation R&D)
         position: Application Engineer
         location: Dhaka, Bangladesh
         start_date: 2023-05
-        end_date: 2024-09
-        summary: "Led firmware development for industrial AMRs (Autonomous Mobile Robots), integrating motor control with IoT dashboards."
+        end_date: 2024-08
+        summary: "Led firmware development for industrial Autonomous Mobile Robots (AMRs), integrating motor control with IoT dashboards."
         highlights:
-          - "Resolved critical hardware-software synchronization latency, ensuring reliable operation in noise-heavy factory environments."
+          - "Resolved critical hardware-software synchronization latency, ensuring reliable operation in noise-heavy factory environments"
+          - "Designed and deployed IoT-integrated embedded systems for industrial automation applications"
+          - "Developed EdTech content: structured microcontroller tutorials and embedded systems learning modules"
 
       - company: University of Liberal Arts Bangladesh (ULAB)
         position: Graduate and Undergraduate Teaching Assistant
         location: Dhaka, Bangladesh
-        start_date: 2022-01
-        end_date: 2024-02
-        summary: "Assisted in teaching EEE 308 (Microcontroller Programming) and EEE 203 (Digital Electronics) to 60+ undergraduate students."
-        highlights:
-          - "Designed and supervised laboratory sessions emphasizing hands-on development with ARM Cortex-M microcontrollers, including interrupt handling, ADC/DAC peripherals, and communication protocols (SPI, I2C, UART)."
+        start_date: 2022-11
+        end_date: 2024-07
+        summary: "Assisted in teaching EEE 308 (Microcontroller Programming) and EEE 203 (Digital Electronics) to 60+ undergraduate students in the Dept. of Electrical and Electronic Engineering."
+        highlights: []
 
     Volunteer: []
 
     Awards:
-      - title: IEEE R10 Ethics Champion
+      - title: "The Gold Standard, The Duke of Edinburgh's International Award"
+        authors: []
+        date: 2025
+        awarder: Awarded by the British High Commissioner to Bangladesh
+        summary: "For sustained excellence in skill development, physical recreation, social welfare, and adventurous activities."
+
+      - title: "Best Paper Award: Scalable Hand Gesture Recognition from Surface Electromyography (sEMG) Signals Using a Hybrid Deep Learning Model"
+        authors:
+          - F. Rabby
+          - R. Das
+          - M. M. Rahman
+          - M. H. Hossain
+          - M. R. Aknda
+        date: 2025
+        awarder: 9th International Conference on Electrical, Electronics and Information Engineering (ICEEIE)
+        url: "https://doi.org/10.1109/ICEEIE66203.2025.11252161"
+        summary: "Achieved 97% accuracy with 616K parameters; introduced a novel benchmark dataset from 26 participants."
+
+      - title: IEEE Region 10 Ethics Champion
         authors: []
         date: 2024
-        awarder: IEEE Region 10 EAAC
-        url: ""
-        summary: "Awarded for ethical leadership with score above 70%."
+        awarder: IEEE Region 10 Ethics Awareness and Advancement Committee (EAAC)
+        summary: "Recognised for excellence in ethical awareness and professional integrity (score above 70%)."
 
-      - title: Richard E. Merwin Scholar
+      - title: ULAB EEE Capstone Project Award (2nd Runners-up)
+        authors: []
+        date: 2024
+        awarder: University of Liberal Arts Bangladesh
+        summary: "Detecting Preeclampsia with ML Algorithms."
+
+      - title: Richard E. Merwin Scholarship
         authors: []
         date: 2023
         awarder: IEEE Computer Society
-        url: ""
-        summary: "Prestigious grant for academic excellence."
+        summary: "International scholarship for outstanding academic excellence and leadership in computer science and engineering."
 
-      - title: Best Paper Award - Scalable Hand Gesture Recognition from Surface Electromyography (sEMG) Signals Using a Hybrid Deep Learning Model
-        authors:
-          - F. Rabby
-          - R. Das
-          - M.M. Rahman
-          - M.H. Hossain
-          - M.R. Aknda
-        date: 2025
-        awarder: 9th International Conference on Electrical, Electronics and Information Engineering (ICEEIE)
-        url: "https://doi.org/10.1109/ICEEIE.2025.11252161"
-        summary: "Achieved 97% accuracy with 616K parameters; introduced a novel benchmark dataset from 26 participants."
+      - title: Peer Mentor Award
+        authors: []
+        date: 2023
+        awarder: ULAB Student Affairs Office
+        summary: "Recognised for exemplary mentorship of junior students."
+
+      - title: "ULAB EEE Olympiad Project Competition Champion: Robotic Arm Using PID and IoT"
+        authors: []
+        date: 2022
+        awarder: University of Liberal Arts Bangladesh
+        summary: ""
 
     Publications:
+      - title: "On-Device Adaptive TinyML for User-Personalized sEMG-Based Wheelchair Control on Resource-Constrained Microcontrollers"
+        authors: [F. Rabby, M. L. Hossain, S. M. N. Ali, J. Hu, S. Islam]
+        publisher: Journal of Neural Engineering (Under Review)
+        releaseDate: 2026
+        summary: "Fully on-device gesture-controlled wheelchair on a 256 KB Arduino Nano 33 BLE Sense Lite; 120-second on-device personalization raised LOSO gesture accuracy from 56.8% to 95.5% across 28 subjects."
+
+      - title: "Quantifying Behavioral Attention Dynamics in Children with Autism Spectrum Disorder During Augmented Reality Learning: A Frame-Level Stochastic Signal Analysis"
+        authors: [F. Rabby, K. A. Mamun, A. B. M. S. U. Doulah]
+        publisher: Elsevier (Under Review)
+        releaseDate: 2026
+        summary: "Two-state CTMC model of frame-level attention across 25 AR learning sessions; steady-state prediction error 0.31%."
+
+      - title: "Quantized TabM: A Resource-Efficient Framework for Adverse Glycemic Event Forecasting"
+        authors: [T. M. Lam, I. R. Shihab, S. E. Arafat, M. S. Saqlain, F. Rabby]
+        publisher: "2026 IEEE International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII)"
+        releaseDate: 2026
+        url: "https://ieeexplore.ieee.org/abstract/document/11661942"
+        summary: "LOSO RMSE 7.93 mg/dL, hypoglycemia recall 96.0%; FP16 quantization reduced model size to 10.27 KB."
+
       - title: "A Pilot Feasibility Study of a Secure, Low-Latency LoRaWAN Wearable for Elderly Care in Resource-Constrained Environments"
-        authors:
-          - F. Rabby
-          - M.A. Azim
-          - A.B.M.S.U. Doulah
-        publisher: Wiley Engineering Reports
+        authors: [F. Rabby, M. A. Azim, A. B. M. S. U. Doulah]
+        publisher: Wiley Engineering Reports (Accepted)
         releaseDate: 2025
-        url: ""
-        summary: "Under review"
+        summary: "Accepted."
 
       - title: "TinySenseNet: A Lightweight sEMG-IMU Fusion Network Using TinyML for Mechanical Arm Control in Low-Resource Settings"
-        authors:
-          - F. Rabby
-          - M.R. Aknda
-          - M.T. Mahi
-          - S.R.A. Ratul
-          - B.Z. Shezan
-        publisher: 2025 IEEE 2nd Int'l Conf. on Computing, Applications and Systems (COMPAS)
+        authors: [F. Rabby, M. R. Aknda, M. T. Mahi, S. R. A. Ratul, B. Z. Shezan]
+        publisher: "2025 IEEE 2nd International Conference on Computing, Applications and Systems (COMPAS)"
         releaseDate: 2025
-        url: "https://doi.org/10.1109/COMPAS.2025.11381831"
-        summary: "Achieved 97.2% accuracy with 1.46 KB model size and 23.8 ms latency, outperforming CNN/LSTM baselines on ESP32"
+        url: "https://doi.org/10.1109/COMPAS67506.2025.11381831"
+        summary: "Achieved 97.2% accuracy with 1.46 KB model size and 23.8 ms latency on ESP32."
 
       - title: "Scalable Hand Gesture Recognition from Surface Electromyography (sEMG) Signals Using a Hybrid Deep Learning Model Evaluated on Diverse Datasets"
-        authors:
-          - F. Rabby
-          - R. Das
-          - M.M. Rahman
-          - M.H. Hossain
-          - M.R. Aknda
-        publisher: 2025 9th Int'l Conf. on Electrical, Electronics and Information Engineering (ICEEIE)
+        authors: [F. Rabby, R. Das, M. M. Rahman, M. H. Hossain, M. R. Aknda]
+        publisher: "2025 9th International Conference on Electrical, Electronics and Information Engineering (ICEEIE)"
         releaseDate: 2025
-        url: "https://doi.org/10.1109/ICEEIE.2025.11252161"
-        summary: "Best Paper Award; Achieved 97% accuracy with 616K parameters; Introduced a novel benchmark dataset from 26 participants"
+        url: "https://doi.org/10.1109/ICEEIE66203.2025.11252161"
+        summary: "Best Paper Award; 97% accuracy with 616K parameters; novel benchmark dataset from 26 participants."
+
+      - title: "Real-Time Brain Tumor Localization and Classification Using YOLOv11 and MONAI MedNeXt"
+        authors: [F. Rabby, M. H. Hossain, M. R. Aknda, B. Z. Shezan, S. S. Mou]
+        publisher: "2025 IEEE 2nd International Conference on Computing, Applications and Systems (COMPAS)"
+        releaseDate: 2025
+        url: "https://ieeexplore.ieee.org/abstract/document/11381706"
+        summary: "99.60% accuracy, 99.64% F1-score; optimized with ONNX and TensorRT for real-time clinical deployment."
 
       - title: "A Parameter-Efficient Deep Learning Model for Preeclampsia Prediction Using Diverse Datasets in Low-Resource Settings"
-        authors:
-          - F. Rabby
-          - M.M. Rahman
-          - R. Das
-          - M.H. Hossain
-          - A.B.M.S.U. Doulah
-        publisher: 2025 Int'l Conf. on Quantum Photonics, AI, and Networking (QPAIN)
+        authors: [F. Rabby, M. M. Rahman, R. Das, M. H. Hossain, A. B. M. S. U. Doulah]
+        publisher: "2025 International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)"
         releaseDate: 2025
-        url: "https://doi.org/10.1109/QPAIN.2025.11172026"
-        summary: "Proposed TabM architecture achieving 0.975 AUC; Utilized SHAP-based interpretability and domain adaptation for edge deployment"
+        url: "https://doi.org/10.1109/QPAIN66474.2025.11172026"
+        summary: "TabM architecture achieving 0.975 AUC with SHAP-based interpretability for edge deployment."
 
       - title: "Preeclampsia Prediction Using Machine Learning with Electronic Medical Records in Low-Resource Settings"
-        authors:
-          - F. Rabby
-          - A.B.M.S.U. Doulah
-        publisher: 2025 2nd Int'l Conf. on Next-Generation Computing, IoT and Machine Learning (NCIM)
+        authors: [F. Rabby, A. B. M. S. U. Doulah]
+        publisher: "2025 2nd International Conference on Next-Generation Computing, IoT and Machine Learning (NCIM)"
         releaseDate: 2025
-        url: "https://doi.org/10.1109/NCIM.2025.11160134"
-        summary: "Evaluated CatBoost and ensemble models achieving 0.999 AUC and 0.98 F1-score for clinical decision support systems"
+        url: "https://doi.org/10.1109/NCIM65934.2025.11160134"
+        summary: "CatBoost achieved AUC 0.9992 and F1-score 0.9812 for early clinical intervention."
+
+      - title: "Dual-Branch Attentional Multi-Fusion Network with Uncertainty Quantification and Explainable AI for Skin Cancer Classification"
+        authors: [A. Saha, F. Rabby, A. Al Khomane, N. Hasan, M. Das]
+        publisher: "2025 28th International Conference on Computer and Information Technology (ICCIT)"
+        releaseDate: 2025
+        url: "https://ieeexplore.ieee.org/abstract/document/11490225"
+        summary: "96.47% accuracy with ROC-AUC above 0.90 across seven classes; CBAM attention, Monte Carlo dropout uncertainty, and Grad-CAM++ explainability."
 
       - title: "Scalable sEMG-Based User-Independent Deep Learning Framework for Assistive Wheelchair Control"
-        authors:
-          - F. Rabby
-          - R. Das
-          - M. Rahman
-          - M.H. Hossain
-          - R.A. Samir
-        publisher: Taylor & Francis (BIM2025 Proceedings)
+        authors: [F. Rabby, R. Das, M. Rahman, M. H. Hossain, R. A. Samir]
+        publisher: "BIM2025 Proceedings, Taylor and Francis (In Press)"
         releaseDate: 2025
-        url: ""
-        summary: "Accepted; Implemented a CNN-BiLSTM-Attention model achieving 97% LOO-CV accuracy and 30.5W power efficiency on ESP32"
+        summary: "Accepted; CNN-BiLSTM-Attention model achieving 97% LOO-CV accuracy on ESP32."
 
       - title: "Early-Stage Coronary Artery Disease Prediction Using Coronary Angiogram for Stenosis Detection in Low-Resource Settings"
-        authors:
-          - F. Rabby
-          - M.M. Rahman
-          - R. Das
-          - M.H. Hossain
-          - R.A. Samir
-          - S.H. Farhaan
-        publisher: Taylor & Francis (BIM2025 Proceedings)
+        authors: [F. Rabby, M. M. Rahman, R. Das, M. H. Hossain, R. A. Samir, S. H. Farhaan]
+        publisher: "BIM2025 Proceedings, Taylor and Francis (In Press)"
         releaseDate: 2025
-        url: ""
-        summary: "Accepted; Dual-branch EfficientNet-B0 + CBAM architecture achieving 99.75% accuracy with Bayesian-refined Grad-CAM interpretability"
-
-    Skills:
-      - name: Edge AI & ML
-        level: ""
-        icon: ""
-        keywords: "TinyML, TensorFlow Lite for Microcontrollers, Edge Impulse, PyTorch, Model Quantization (PTQ/QAT)"
-
-      - name: Hardware Platforms
-        level: ""
-        icon: ""
-        keywords: "STM32 (ARM Cortex-M4/M7), ESP32, LoRaWAN (SX1278), Biomedical Sensors (EMG/ECG)"
-
-      - name: Software & Tools
-        level: ""
-        icon: ""
-        keywords: "Python, C/C++ (Embedded), MATLAB, VS Code, Git, Proteus, KiCAD"
-
-      - name: Lab Equipment
-        level: ""
-        icon: ""
-        keywords: "Digital Oscilloscopes, Function Generators, Soldering (SMD)"
-
-    Languages:
-      - name: English
-        summary: "Fluent (Professional working proficiency)"
-
-      - name: Bengali
-        summary: "Native"
-
-    Interests:
-      - name: Research Interests
-        icon: ""
-        keywords: "Embedded Machine Learning, TinyML, Edge AI, Robotics, Healthcare Applications, Computer Vision, Behavior Analysis"
-
-    Certificates: []
+        summary: "Accepted; dual-branch EfficientNet-B0 and CBAM architecture achieving 99.75% accuracy with Bayesian-refined Grad-CAM interpretability."
 
     Projects:
-      - name: "Quantifying Sustained Attention and Distraction in Children with ADHD Using Augmented Reality Literacy Tasks and Automated Computer Vision"
-        summary: "Developed an automated computer vision framework to quantify sustained attention duration and distraction frequency in children with ADHD during augmented reality-based literacy tasks. Processed video streams from an AR literacy application (3D letter and object overlays on iPad) to train supervised models on annotated datasets, enabling real-time, annotation-free behavioral analysis. Implemented deep learning pipelines for gaze estimation, head-pose tracking, and behavioral feature extraction to facilitate objective ADHD assessment without manual observation."
+      - name: "Privacy-Preserving Federated TinyML for Distracted E-Bike Riding Detection"
+        summary: "Lead Researcher (2026--present). Privacy-preserving federated learning to detect student phone-use distraction during e-bike riding from smartphone sensors, without raw data leaving the device. Addresses Android/iPhone sensor and model heterogeneity, Android screen-state weak labels for iOS, and privacy leakage for rare sensor configurations. A bilingual (English/Chinese) web data-collection tool is built; pilot validation and university ethics approval are in progress prior to student recruitment."
         highlights:
-          - "Role: Collaborator"
-          - "Supervisor: Dr. A.B.M. Sayeed Ud Doulah"
-          - "Tech: Python, OpenCV, MediaPipe, TensorFlow/Keras, Machine Learning, AR"
-        start_date: ""
-        end_date: ""
+          - "Role: Lead Researcher"
+          - "Tech: Federated Learning, TinyML, Android/iOS Smartphone Sensing, IMU/Barometer/Magnetometer, Secure Aggregation"
+        start_date: "2026"
 
       - name: "Adaptive TinyML-Based sEMG Wheelchair Control System"
-        summary: "Designing an Adaptive TinyML framework to control a robotic wheelchair using Surface Electromyography (sEMG) signals. Implementing a lightweight Convolutional Neural Network (CNN) on an Esp32 edge device, utilizing int8 quantization to reduce model footprint by 65%. Optimized the system for real-time inference with latency <100ms, enabling fluid motor control for disabled users. Addressing \"concept drift\" in bio-signals by experimenting with on-device transfer learning techniques."
+        summary: "Hardware Lead (Sep 2024--present). Adaptive TinyML framework for robotic wheelchair control using sEMG biosignals, with a lightweight CNN on ESP32, end-to-end latency under 100 ms, int8 quantization reducing model footprint by about 65%, and on-device incremental learning for biosignal concept drift."
         highlights:
           - "Role: Hardware Lead"
-          - "Tech: TinyML, Edge Impulse, EMG Sensors"
-        start_date: ""
-        end_date: ""
+          - "Tech: TinyML, Edge Impulse, EMG Sensors, ESP32"
+        start_date: "2024-09"
+
+      - name: "Adverse Glycaemic Event Forecasting on Edge Devices"
+        summary: "Lead Researcher (Jan 2026--present). Resource-efficient hypoglycaemia forecasting from continuous glucose monitoring time-series data for ARM Cortex-M wearables, with SHAP explainability and FP16 post-training quantization for memory constraints below 256 KB SRAM."
+        highlights:
+          - "Role: Lead Researcher"
+          - "Tech: TinyML, ARM Cortex-M7, CGM Time-Series, SHAP, FP16 Quantization"
+        start_date: "2026-01"
 
       - name: "SmartBowel Wear: Textile-Based Colorectal Cancer Risk Stratification"
-        summary: "Designing a wearable belt integrating MEMS acoustic sensors for continuous bowel sound monitoring with on-device DSP and TinyML-based classification. Developing a preprocessing pipeline (bandpass filtering, spectrogram generation) optimized using Cortex-M7 SIMD instructions for real-time edge inference. Training lightweight CNN architectures for colorectal cancer risk stratification targeting deployment in low-resource and underserved populations."
+        summary: "Collaborator (Dec 2025--present), supervised by Dr. A. B. M. Sayeed Ud Doulah. Wearable belt integrating MEMS acoustic sensors for continuous bowel sound monitoring with on-device DSP and TinyML classification on STM32H7, with low-power Bluetooth LE communication."
         highlights:
           - "Role: Collaborator"
-          - "Supervisor: Dr. A.B.M. Sayeed Ud Doulah"
-          - "Tech: STM32H7 (Cortex-M7), C/C++, MEMS Microphones, Bluetooth LE, DSP, TinyML"
-        start_date: ""
-        end_date: ""
+          - "Tech: STM32H7, C/C++, MEMS Microphones, Bluetooth LE, DSP, TinyML"
+        start_date: "2025-12"
+
+      - name: "ASD Attention Quantification via Augmented Reality and Computer Vision"
+        summary: "Collaborator, supervised by Dr. A. B. M. Sayeed Ud Doulah. Supervised ML models on annotated video datasets to detect attention lapses in children with ASD, with gaze estimation, head-pose tracking, and real-time annotation-free behavioural analytics for AR-based literacy tasks."
+        highlights:
+          - "Role: Collaborator"
+          - "Tech: Python, OpenCV, MediaPipe, TensorFlow/Keras, AR (iPad)"
+
+    Skills:
+      - name: Edge AI and TinyML
+        level: ""
+        icon: ""
+        keywords: "TensorFlow Lite Micro, Edge Impulse, Model Quantization (int8, FP16, PTQ/QAT), ARM Cortex-M Optimization, Hardware-Aware NAS, On-Device Learning"
+
+      - name: Machine Learning
+        level: ""
+        icon: ""
+        keywords: "TensorFlow, PyTorch, Keras, scikit-learn, Federated Learning, SHAP Interpretability, Time-Series Forecasting"
+
+      - name: Embedded Systems
+        level: ""
+        icon: ""
+        keywords: "STM32 (ARM Cortex-M4/M7), ESP32, Arduino, Firmware Development (C/C++), RTOS, ADC/DAC, SPI, I2C, UART"
+
+      - name: Biosignal Processing
+        level: ""
+        icon: ""
+        keywords: "EMG/ECG Acquisition, DSP (Bandpass Filtering, Spectrograms, SIMD), MEMS Sensors, Low-Power Sensor Design"
+
+      - name: IoT and Communication
+        level: ""
+        icon: ""
+        keywords: "LoRaWAN (SX1278), Bluetooth LE, MQTT, AWS IoT, Azure IoT"
+
+      - name: Programming and Tools
+        level: ""
+        icon: ""
+        keywords: "Python, C/C++ (Embedded), MATLAB, Git, VS Code, Proteus, KiCAD, Roboflow, Jupyter, Anaconda, MATLAB Simulink"
+
+      - name: Hardware and Lab
+        level: ""
+        icon: ""
+        keywords: "PCB Design (KiCAD), SMD Soldering, Digital Oscilloscopes, Function Generators"
+
+    Languages:
+      - name: Bengali
+        summary: "Mother tongue"
+
+      - name: English
+        summary: "B2 Independent User (IELTS Academic 6.5: Listening 7.0, Reading 7.0, Writing 6.0, Speaking 6.5)"
+
+      - name: German
+        summary: "A1 Basic User"
+
+    Interests:
+      - name: Core Areas
+        icon: ""
+        keywords: "Embedded Machine Learning (TinyML), Edge AI, Neural Network Compression, On-Device Learning, Hardware-Aware Neural Architecture Search"
+
+      - name: Applied Domains
+        icon: ""
+        keywords: "Assistive Robotics, Wearable Healthcare, Biosignal Processing, Computer Vision, Industrial IoT, Clinical Decision Support Systems"
+
+      - name: Emerging Direction
+        icon: ""
+        keywords: "Privacy-Preserving Federated Learning, Heterogeneous Edge AI, Cross-Platform Smartphone Sensing (Android/iOS), AI for Micromobility Safety"
+
+    Leadership and Memberships:
+      - bullet: "**Founder and Lead, Tiny Neurons Research Group** -- applied TinyML research group with 20+ active members focused on embedded AI and edge ML."
+      - bullet: "**Chairperson, IEEE ULAB Student Branch** (Mar 2023 -- Aug 2023) -- led 50+ active members; organised workshops, hackathons, and seminars with 200+ participants. Previously Vice-Chairperson (2022--2023) and Secretary (2021--2022)."
+      - bullet: "**ULAB Electronics and Robotics Club** -- Assistant Organising Secretary (2021--2022) and Assistant Publication Secretary (2021)."
+      - bullet: "**IEEE Member** and **IEEE Computer Society Member**; IEEE Region 10 Ethics Champion (2024)."
+
+    Certificates: []
 
     References:
       - name: "Dr. Nafees Mansoor"
         icon: ""
         reference: |
-          Professor, Dept. of CSE, University of Liberal Arts Bangladesh
+          Professor and Head, Dept. of CSE, University of Liberal Arts Bangladesh
           Email: nafees.mansoor@ulab.edu.bd
-          Phone: +880 1819 242 323
 
       - name: "Dr. Abul Barkat Mollah Sayeed Ud Doulah"
         icon: ""
         reference: |
-          Associate Professor, Dept. of EEE, Southeast University
+          Associate Professor, Dept. of EEE, Southeast University, Bangladesh
           Email: sayeed.doulah@seu.edu.bd
-          Phone: +880 1936 510 317
