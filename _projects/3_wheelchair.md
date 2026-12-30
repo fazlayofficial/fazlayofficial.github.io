@@ -2,6 +2,7 @@
 layout: page
 title: Adaptive TinyML sEMG Wheelchair Control
 description: Fully on-device, user-personalized sEMG wheelchair control on a 256 KB microcontroller (LOSO accuracy 56.8% to 95.5% after 120-second personalization).
+img: assets/img/projects/wheelchair.svg
 importance: 1
 category: Ongoing
 ---

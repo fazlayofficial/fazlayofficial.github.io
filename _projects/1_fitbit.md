@@ -2,6 +2,7 @@
 layout: page
 title: Wearable Motor Behavior Monitoring for ASD
 description: A continuous, passive IMU sensing platform using Fitbit Versa 3 for ASD behavioral monitoring.
+img: assets/img/projects/fitbit-asd.svg
 importance: 1
 category: Completed
 ---

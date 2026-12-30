@@ -2,6 +2,7 @@
 layout: page
 title: SmartBowel Wear
 description: Textile-based wearable for colorectal cancer risk stratification using MEMS acoustic sensors and on-device TinyML.
+img: assets/img/projects/smartbowel.svg
 importance: 3
 category: Ongoing
 ---

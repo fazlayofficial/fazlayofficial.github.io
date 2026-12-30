@@ -2,6 +2,7 @@
 layout: page
 title: ASD Attention Quantification via AR & Computer Vision
 description: Automated attention and distraction quantification for children with ASD during augmented-reality literacy tasks.
+img: assets/img/projects/asd-attention.svg
 importance: 4
 category: Ongoing
 ---

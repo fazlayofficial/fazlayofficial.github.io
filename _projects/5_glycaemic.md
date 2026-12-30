@@ -2,6 +2,7 @@
 layout: page
 title: Adverse Glycaemic Event Forecasting on Edge Devices
 description: Resource-efficient hypoglycaemia forecasting from CGM time-series data for ARM Cortex-M wearable platforms.
+img: assets/img/projects/glycaemic.svg
 importance: 2
 category: Ongoing
 ---

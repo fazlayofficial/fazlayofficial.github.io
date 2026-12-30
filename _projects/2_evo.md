@@ -2,6 +2,7 @@
 layout: page
 title: Evo_Extractor Framework
 description: A Framework for High-Fidelity sEMG Signal Acquisition.
+img: assets/img/projects/evo-extractor.svg
 importance: 2
 category: Completed
 ---

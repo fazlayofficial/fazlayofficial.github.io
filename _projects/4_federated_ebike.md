@@ -2,6 +2,7 @@
 layout: page
 title: Privacy-Preserving Federated TinyML for E-Bike Safety
 description: Federated TinyML across heterogeneous Android/iPhone smartphones to detect distracted e-bike riding without raw data leaving the device.
+img: assets/img/projects/federated-ebike.svg
 importance: 1
 category: Ongoing
 ---
